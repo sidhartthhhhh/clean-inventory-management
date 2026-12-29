@@ -8,5 +8,5 @@ services:
     envVars:
       - key: DJANGO_SETTINGS_MODULE
         value: InventoryMS.settings
-      - key: SECRET_KEY
+      - key: DJANGO_SECRET_KEY
         generateValue: true
